@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Range · Lebanese brands, at your door the same day</title>
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<meta name="description" content="The Lebanese brands you follow on Instagram, in one app, delivered the same day across Beirut, the Metn and the coast up to Jounieh. One $3.50 delivery fee and free returns.">
+<meta name="description" content="The Lebanese brands you follow on Instagram, in one app, delivered the same day across Beirut, Metn and the coast up to Jounieh. One $3.50 delivery fee and free returns.">
 <meta name="theme-color" content="#2d2a5e">
 <meta property="og:title" content="Range · Lebanese brands, at your door the same day">
 <meta property="og:description" content="One app. One box. Same day. Join the list for launch day.">
-<meta property="og:image" content="https://rangelebanon.com/img/amari_gem-hero.jpg">
+<meta property="og:image" content="https://rangelebanon.com/img/dripple-hand.jpg">
 <link rel="canonical" href="https://rangelebanon.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Syncopate:wght@700&family=Tajawal:wght@400;500;700;800&display=swap">
-<link rel="preload" as="image" href="/img/amari_gem-hero.jpg">
+<link rel="preload" as="image" href="/img/dripple-hand.jpg">
 <style>
 :root{
   --navy:#2d2a5e;--navy-2:#1d1b40;--navy-3:#141331;
@@ -167,6 +167,16 @@ section{padding:110px 0}
 .num b{display:block;font:700 clamp(44px,5vw,68px)/1 var(--sans);letter-spacing:-.04em}
 .num span{display:block;margin-top:14px;color:#c9cff0;font-size:16px}
 .nums .label{grid-column:1/-1;color:#c9cff0}
+/* range pass */
+.pass{background:var(--cream);border-radius:36px;padding:72px 64px;display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+.pass h2{font-size:clamp(34px,4.4vw,56px);line-height:1.02;margin-bottom:18px}
+.pass p{color:var(--muted);font-size:18px;max-width:26em}
+.pass .note{font-size:15px;margin-top:14px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:28px 24px}
+.plan b{display:block;font:700 clamp(40px,4.4vw,56px)/1 var(--sans);letter-spacing:-.04em}
+.plan span{display:block;margin-top:10px;color:var(--muted)}
+.plan small{display:inline-block;margin-top:14px;background:var(--mist);color:var(--navy);font-weight:600;font-size:13px;padding:5px 10px;border-radius:99px}
 
 /* brands cta */
 .sell{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:36px;overflow:hidden;background:var(--cream)}
@@ -245,7 +255,7 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
   .steps{grid-template-columns:1fr}
   .rail{grid-template-columns:repeat(2,1fr)}
   .nums{grid-template-columns:1fr;padding:56px 32px}
-  .sell{grid-template-columns:1fr}.sell .txt{padding:48px 28px}.sell .pic{min-height:360px}
+  .pass{grid-template-columns:1fr;padding:48px 28px;gap:32px}.sell{grid-template-columns:1fr}.sell .txt{padding:48px 28px}.sell .pic{min-height:360px}
   .wl{grid-template-columns:1fr;padding:56px 28px}
   .faq{grid-template-columns:1fr;gap:20px}
   footer .top{grid-template-columns:1fr 1fr}
@@ -291,8 +301,8 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1 data-html="1" data-en="Lebanese brands. <em>One box.</em> Same day." data-ar="ماركات لبنانية. صندوق واحد. في نفس اليوم.">Lebanese brands. <em>One box.</em> Same day.</h1>
-      <p class="sub" data-en="The Lebanese labels you follow on Instagram, together in one app. Order from as many as you like, get one box at your door the same day." data-ar="الماركات اللبنانية التي تتابعها على إنستغرام، معاً في تطبيق واحد. اطلب من أي عدد منها، ويصلك صندوق واحد إلى بابك في نفس اليوم.">The Lebanese labels you follow on Instagram, together in one app. Order from as many as you like, get one box at your door the same day.</p>
+      <h1 data-html="1" data-en="Lebanese brands. <em>One box.</em> Delivered same day." data-ar="ماركات لبنانية. صندوق واحد. التوصيل في نفس اليوم.">Lebanese brands. <em>One box.</em> Delivered same day.</h1>
+      <p class="sub" data-en="The Lebanese labels you follow on Instagram, all under one roof. Order from as many as you like, get one box at your door the same day." data-ar="الماركات اللبنانية التي تتابعها على إنستغرام، كلها تحت سقف واحد. اطلب من أي عدد منها، ويصلك صندوق واحد إلى بابك في نفس اليوم.">The Lebanese labels you follow on Instagram, all under one roof. Order from as many as you like, get one box at your door the same day.</p>
       <form class="join waitlist" data-src="site-hero">
         <input name="phone" inputmode="tel" autocomplete="tel" placeholder="Your WhatsApp number" data-ph-en="Your WhatsApp number" data-ph-ar="رقم واتساب">
         <button class="btn btn-navy" type="submit"><span data-en="Get early access" data-ar="احصل على دخول مبكر">Get early access</span><svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -304,13 +314,13 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
       </div>
     </div>
     <div class="collage" aria-hidden="true">
-      <div class="ph a"><img src="/img/amari_gem-hero.jpg" alt="" width="934" height="1400"></div>
-      <div class="ph b"><img src="/img/amari_gem-1.jpg" alt="" width="1400" height="1400"></div>
-      <div class="ph c"><img src="/img/maqui-1.jpg" alt="" width="933" height="1400"></div>
+      <div class="ph a"><img src="/img/dripple-hand.jpg" alt="" width="900" height="1200"></div>
+      <div class="ph b"><img src="/img/vb-flipclock.jpg" alt="" width="720" height="720"></div>
+      <div class="ph c"><img src="/img/refine-set.jpg" alt="" width="1400" height="933"></div>
       <div class="float time"><b>&#10003;</b><span data-en="Delivered today" data-ar="وصل اليوم">Delivered today</span></div>
       <div class="float order">
         <div class="row"><span class="t" data-en="One order, 3 brands" data-ar="طلب واحد، 3 ماركات">One order, 3 brands</span><span class="m" data-en="Today" data-ar="اليوم">Today</span></div>
-        <div class="ois"><div class="oi"><img src="/img/amari_gem-1.jpg" alt=""><div class="n"><b data-en="Necklace" data-ar="قلادة">Necklace</b><span>Amari Gem</span></div></div><div class="oi"><img src="/img/maqui-1.jpg" alt=""><div class="n"><b data-en="Hair clip" data-ar="مشبك شعر">Hair clip</b><span>Maqui</span></div></div><div class="oi"><img src="/img/dripple-pink.jpg" alt=""><div class="n"><b data-en="Water bottle" data-ar="قارورة مياه">Water bottle</b><span>Dripple</span></div></div></div>
+        <div class="ois"><div class="oi"><img src="/img/vb-flipclock.jpg" alt=""><div class="n"><b data-en="Flip clock" data-ar="ساعة قلّابة">Flip clock</b><span>Vacation&amp;Beyond</span></div></div><div class="oi"><img src="/img/dripple-hand.jpg" alt=""><div class="n"><b data-en="Water bottle" data-ar="قارورة مياه">Water bottle</b><span>Dripple</span></div></div><div class="oi"><img src="/img/onof-brush.jpg" alt=""><div class="n"><b data-en="Toothbrush" data-ar="فرشاة أسنان">Toothbrush</b><span>Onof</span></div></div></div>
         <div class="of"><span class="m" data-en="One delivery" data-ar="توصيلة واحدة">One delivery</span><span class="ok">&#10003; <span data-en="Arrives today" data-ar="يصل اليوم">Arrives today</span></span></div>
       </div>
     </div>
@@ -320,15 +330,15 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
 <section id="worlds">
   <div class="wrap">
     <div class="head rv">
-      <div><span class="k label" data-en="Shop by world" data-ar="تسوّق حسب العالم">Shop by world</span><h2 data-en="All your favourite Lebanese brands, in one place." data-ar="كل ماركاتك اللبنانية المفضلة، في مكان واحد.">All your favourite Lebanese brands, in one place.</h2></div>
-      <p data-en="Fashion, beauty, jewellery, home and wellness, from independent Lebanese brands. Real stock from the brands themselves, so what you see is what arrives." data-ar="أزياء وجمال ومجوهرات ومنزل وعافية، من ماركات لبنانية مستقلة. بضاعة حقيقية من الماركات نفسها، فما تراه هو ما يصلك.">Fashion, beauty, jewellery, home and wellness, from independent Lebanese brands. Real stock from the brands themselves, so what you see is what arrives.</p>
+      <div><span class="k label" data-en="Shop by category" data-ar="تسوّق حسب الفئة">Shop by category</span><h2 data-en="All your favourite Lebanese brands, under one roof." data-ar="كل ماركاتك اللبنانية المفضلة، تحت سقف واحد.">All your favourite Lebanese brands, under one roof.</h2></div>
+      <p data-en="Fashion, beauty, jewellery, home, pets and wellness, from independent Lebanese brands. Real stock from the brands themselves, so what you see is what arrives." data-ar="أزياء وجمال ومجوهرات ومنزل وحيوانات أليفة وعافية، من ماركات لبنانية مستقلة. بضاعة حقيقية من الماركات نفسها، فما تراه هو ما يصلك.">Fashion, beauty, jewellery, home, pets and wellness, from independent Lebanese brands. Real stock from the brands themselves, so what you see is what arrives.</p>
     </div>
     <div class="worlds rv">
-      <a class="world big" href="#join"><img src="/img/maqui-edit.jpg" alt="Beauty" loading="lazy"><div class="in"><span class="label" data-en="Beauty" data-ar="جمال">Beauty</span><h3 data-en="Colour, care, made in Lebanon" data-ar="ألوان وعناية، صُنعت في لبنان">Colour, care, made in Lebanon</h3></div></a>
+      <a class="world big" href="#join"><img src="/img/vb-plant.jpg" alt="Home" loading="lazy"><div class="in"><span class="label" data-en="Home" data-ar="منزل">Home</span><h3 data-en="Pieces for every room" data-ar="قطع لكل غرفة">Pieces for every room</h3></div></a>
       <a class="world" href="#join"><img src="/img/amari_gem-9.jpg" alt="Jewellery" loading="lazy"><div class="in"><span class="label" data-en="Jewellery" data-ar="مجوهرات">Jewellery</span><h3 data-en="Small gold, big days" data-ar="ذهب صغير لأيام كبيرة">Small gold, big days</h3></div></a>
-      <a class="world" href="#join"><img src="/img/refine-set.jpg" alt="Hair tools" loading="lazy"><div class="in"><span class="label" data-en="Hair" data-ar="شعر">Hair</span><h3 data-en="Salon finish at home" data-ar="لمسة الصالون في البيت">Salon finish at home</h3></div></a>
+      <a class="world" href="#join"><img src="/img/dripple-petbowls.jpg" alt="Pets" loading="lazy"><div class="in"><span class="label" data-en="Pets" data-ar="حيوانات أليفة">Pets</span><h3 data-en="For the whole family" data-ar="لكل العائلة">For the whole family</h3></div></a>
       <a class="world" href="#join"><img src="/img/onof-brush.jpg" alt="Oral care" loading="lazy"><div class="in"><span class="label" data-en="Care" data-ar="عناية">Care</span><h3 data-en="Fresh every morning" data-ar="انتعاش كل صباح">Fresh every morning</h3></div></a>
-      <a class="world" href="#join"><img src="/img/dripple-hand.jpg" alt="Bottles" loading="lazy"><div class="in"><span class="label" data-en="On the go" data-ar="للتنقّل">On the go</span><h3 data-en="Made to move" data-ar="صُنعت للحركة">Made to move</h3></div></a>
+      <a class="world" href="#join"><img src="/img/dripple-9.jpg" alt="Bottles" loading="lazy"><div class="in"><span class="label" data-en="On the go" data-ar="للتنقّل">On the go</span><h3 data-en="Made to move" data-ar="صُنعت للحركة">Made to move</h3></div></a>
     </div>
   </div>
 </section>
@@ -350,10 +360,27 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
   </div>
 </section>
 
+<section id="pass">
+  <div class="wrap">
+    <div class="pass rv">
+      <div>
+        <span class="k label" data-en="Range Pass" data-ar="Range Pass">Range Pass</span>
+        <h2 data-en="Free delivery on every order." data-ar="توصيل مجاني على كل طلب.">Free delivery on every order.</h2>
+        <p data-en="A membership for people who order often. Add it to any order in the app and it starts at once, so that order already arrives free. Stop renewing any time in two taps." data-ar="اشتراك لمن يطلب كثيراً. أضفه إلى أي طلب في التطبيق ويبدأ فوراً، فيصلك هذا الطلب مجاناً. أوقف التجديد متى شئت بنقرتين.">A membership for people who order often. Add it to any order in the app and it starts at once, so that order already arrives free. Stop renewing any time in two taps.</p>
+        <p class="note" data-en="Up to 20 free deliveries every 30 days." data-ar="حتى 20 توصيلة مجانية كل 30 يوماً.">Up to 20 free deliveries every 30 days.</p>
+      </div>
+      <div class="plans">
+        <div class="plan"><b>$20</b><span data-en="a month" data-ar="في الشهر">a month</span></div>
+        <div class="plan"><b>$199</b><span data-en="a year" data-ar="في السنة">a year</span><small data-en="Save $41" data-ar="وفّر 41$">Save $41</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="edit">
   <div class="wrap">
     <div class="frame rv">
-      <img src="/img/amari_gem-beirut.jpg" alt="" loading="lazy" style="object-position:center 35%">
+      <img src="/img/beirut-sunset.jpg" alt="" loading="lazy" style="object-position:center 60%">
       <div class="copy">
         <span class="label" data-en="Only on Range" data-ar="حصرياً على Range">Only on Range</span>
         <h2 data-en="The brands you discover on Instagram, finally a tap away." data-ar="الماركات التي تكتشفها على إنستغرام، أخيراً على بُعد نقرة.">The brands you discover on Instagram, finally a tap away.</h2>
@@ -366,14 +393,14 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
 <section>
   <div class="wrap">
     <div class="head rv">
-      <div><span class="k label" data-en="A first look" data-ar="نظرة أولى">A first look</span><h2 data-en="Made in Lebanon." data-ar="صُنع في لبنان.">Made in Lebanon.</h2></div>
-      <p data-en="A few pieces from the independent Lebanese brands getting ready for launch day." data-ar="بعض القطع من الماركات اللبنانية المستقلة التي تستعد ليوم الإطلاق.">A few pieces from the independent Lebanese brands getting ready for launch day.</p>
+      <div><span class="k label" data-en="A first look" data-ar="نظرة أولى">A first look</span><h2 data-en="From Lebanese brands." data-ar="من ماركات لبنانية.">From Lebanese brands.</h2></div>
+      <p data-en="A selection from the independent Lebanese brands getting ready for launch day." data-ar="مختارات من الماركات اللبنانية المستقلة التي تستعد ليوم الإطلاق.">A selection from the independent Lebanese brands getting ready for launch day.</p>
     </div>
     <div class="rail rv">
       <a class="prod" href="#join"><div class="im"><img src="/img/dripple-pink.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="On the go" data-ar="للتنقّل">On the go</span></div><div class="nm" data-en="Water bottles" data-ar="قوارير مياه">Water bottles</div></a>
-      <a class="prod" href="#join"><div class="im"><img src="/img/amari_gem-4.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Jewellery" data-ar="مجوهرات">Jewellery</span></div><div class="nm" data-en="Fine chains" data-ar="سلاسل ناعمة">Fine chains</div></a>
-      <a class="prod" href="#join"><div class="im"><img src="/img/thestrip-relief.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Wellness" data-ar="عافية">Wellness</span></div><div class="nm" data-en="Relief patches" data-ar="لصقات للتخفيف">Relief patches</div></a>
-      <a class="prod" href="#join"><div class="im"><img src="/img/refine-2.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Beauty" data-ar="جمال">Beauty</span></div><div class="nm" data-en="Hair tools" data-ar="أدوات الشعر">Hair tools</div></a>
+      <a class="prod" href="#join"><div class="im"><img src="/img/amari_gem-1.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Jewellery" data-ar="مجوهرات">Jewellery</span></div><div class="nm" data-en="Pendants" data-ar="قلادات">Pendants</div></a>
+      <a class="prod" href="#join"><div class="im"><img src="/img/onof-2.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Care" data-ar="عناية">Care</span></div><div class="nm" data-en="Bamboo toothbrushes" data-ar="فراشي أسنان من الخيزران">Bamboo toothbrushes</div></a>
+      <a class="prod" href="#join"><div class="im"><img src="/img/onof-8.jpg" alt="" loading="lazy"></div><div class="b label"><span data-en="Kids" data-ar="أطفال">Kids</span></div><div class="nm" data-en="Kids toothbrushes" data-ar="فراشي أسنان للأطفال">Kids toothbrushes</div></a>
     </div>
   </div>
 </section>
@@ -382,8 +409,8 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
   <div class="wrap">
     <div class="nums rv">
       <span class="label" data-en="The Range promise" data-ar="وعد Range">The Range promise</span>
-      <div class="num"><b data-en="Today" data-ar="اليوم">Today</b><span data-en="From our hub to your door, the same day, across Beirut, the Metn and Jounieh" data-ar="من مركزنا إلى بابك في نفس اليوم، في بيروت والمتن وجونية">From our hub to your door, the same day, across Beirut, the Metn and Jounieh</span></div>
-      <div class="num"><b>$3.50</b><span data-en="One delivery fee, however many brands are in the box" data-ar="رسم توصيل واحد مهما كان عدد الماركات">One delivery fee, however many brands are in the box</span></div>
+      <div class="num"><b data-en="Today" data-ar="اليوم">Today</b><span data-en="From our hub to your door, the same day, across Beirut, Metn and Jounieh" data-ar="من مركزنا إلى بابك في نفس اليوم، في بيروت والمتن وجونية">From our hub to your door, the same day, across Beirut, Metn and Jounieh</span></div>
+      <div class="num"><b>$3.50</b><span data-en="One delivery fee, no matter how many brands are in the box" data-ar="رسم توصيل واحد مهما كان عدد الماركات في الصندوق">One delivery fee, no matter how many brands are in the box</span></div>
       <div class="num"><b>7</b><span data-en="Days to return, with free pickup from your door" data-ar="أيام للإرجاع، مع استلام مجاني من بابك">Days to return, with free pickup from your door</span></div>
     </div>
   </div>
@@ -406,7 +433,7 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
           <div class="msg" data-msg></div>
         </form>
       </div>
-      <div class="pic"><img src="/img/amari_gem-beach.jpg" alt="" loading="lazy" style="object-position:center 20%"></div>
+      <div class="pic"><img src="/img/vb-mugs.jpg" alt="" loading="lazy" style="object-position:center 50%"></div>
     </div>
   </div>
 </section>
@@ -434,13 +461,14 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
 
 <section id="faq" style="padding-top:0">
   <div class="wrap faq">
-    <div class="rv"><span class="k label" data-en="Questions" data-ar="أسئلة">Questions</span><h2 style="font-size:clamp(34px,4vw,52px);line-height:1.03" data-en="Good to know." data-ar="من المفيد أن تعرف.">Good to know.</h2></div>
+    <div class="rv"><span class="k label" data-en="Questions" data-ar="أسئلة">Questions</span><h2 style="font-size:clamp(34px,4vw,52px);line-height:1.03" data-en="Frequently asked questions" data-ar="الأسئلة الشائعة">Frequently asked questions</h2></div>
     <div class="rv">
-      <details><summary data-en="Where do you deliver?" data-ar="أين توصلون؟">Where do you deliver?</summary><p data-en="Beirut, Hazmieh, the Metn up to Bikfaya and the coast up to Jounieh, all the same day. More areas follow once the first ones run smoothly." data-ar="بيروت والحازمية والمتن حتى بكفيا والساحل حتى جونية، وكلها في نفس اليوم. مناطق أخرى تأتي بعد أن تستقر الأولى.">Beirut, Hazmieh, the Metn up to Bikfaya and the coast up to Jounieh, all the same day. More areas follow once the first ones run smoothly.</p></details>
-      <details><summary data-en="How much is delivery?" data-ar="كم كلفة التوصيل؟">How much is delivery?</summary><p data-en="One flat $3.50 per order, however many brands are in it. With Range Pass, delivery is free." data-ar="3.50$ ثابتة لكل طلب، مهما كان عدد الماركات فيه. مع Range Pass التوصيل مجاني.">One flat $3.50 per order, however many brands are in it. With Range Pass, delivery is free.</p></details>
-      <details><summary data-en="How can I pay?" data-ar="كيف أدفع؟">How can I pay?</summary><p data-en="Cash at the door, in dollars or lira. More ways to pay are coming soon." data-ar="كاش عند الباب، بالدولار أو الليرة. طرق دفع أخرى قريباً.">Cash at the door, in dollars or lira. More ways to pay are coming soon.</p></details>
-      <details><summary data-en="What if I want to return something?" data-ar="ماذا لو أردت إرجاع شيء؟">What if I want to return something?</summary><p data-en="Book it in the app within 7 days and a rider collects it from your door for free. Your refund is added to your Range wallet as soon as we check the item." data-ar="احجز الإرجاع في التطبيق خلال 7 أيام ويأخذه سائق من بابك مجاناً. يُضاف المبلغ إلى محفظة Range فور فحص القطعة.">Book it in the app within 7 days and a rider collects it from your door for free. Your refund is added to your Range wallet as soon as we check the item.</p></details>
-      <details><summary data-en="I run a brand. How do I join?" data-ar="لدي ماركة. كيف أنضم؟">I run a brand. How do I join?</summary><p data-en="Fill in the short form in the For brands section and our team will contact you." data-ar="املأ النموذج القصير في قسم الماركات وسيتواصل معك فريقنا.">Fill in the short form in the For brands section and our team will contact you.</p></details>
+      <details><summary data-en="Where do you deliver?" data-ar="أين توصلون؟">Where do you deliver?</summary><p data-en="Beirut, Hazmieh, Metn up to Bikfaya and the coast up to Jounieh, all the same day. More areas to follow." data-ar="بيروت والحازمية والمتن حتى بكفيا والساحل حتى جونية، وكلها في نفس اليوم. مناطق أخرى قريباً.">Beirut, Hazmieh, Metn up to Bikfaya and the coast up to Jounieh, all the same day. More areas to follow.</p></details>
+      <details><summary data-en="How much is delivery?" data-ar="كم كلفة التوصيل؟">How much is delivery?</summary><p data-en="One flat $3.50 per order, no matter how many brands are in the box. With Range Pass, delivery is free." data-ar="3.50$ ثابتة لكل طلب، مهما كان عدد الماركات في الصندوق. مع Range Pass التوصيل مجاني.">One flat $3.50 per order, no matter how many brands are in the box. With Range Pass, delivery is free.</p></details>
+      <details><summary data-en="What is Range Pass?" data-ar="ما هو Range Pass؟">What is Range Pass?</summary><p data-en="A membership for people who order often: $20 a month or $199 a year for free delivery on every order, up to 20 deliveries every 30 days. Add it to any order in the app and stop renewing any time." data-ar="اشتراك لمن يطلب كثيراً: 20$ في الشهر أو 199$ في السنة مقابل توصيل مجاني على كل طلب، حتى 20 توصيلة كل 30 يوماً. أضفه إلى أي طلب في التطبيق وأوقف التجديد متى شئت.">A membership for people who order often: $20 a month or $199 a year for free delivery on every order, up to 20 deliveries every 30 days. Add it to any order in the app and stop renewing any time.</p></details>
+      <details><summary data-en="How can I pay?" data-ar="كيف أدفع؟">How can I pay?</summary><p data-en="Cash at the door in dollars or lira, Whish, OMT or card." data-ar="كاش عند الباب بالدولار أو الليرة، أو Whish أو OMT أو البطاقة.">Cash at the door in dollars or lira, Whish, OMT or card.</p></details>
+      <details><summary data-en="What if I want to return something?" data-ar="ماذا لو أردت إرجاع شيء؟">What if I want to return something?</summary><p data-en="Book it in the app within 7 days and a rider collects it from your door for free. Your refund is added to your Range wallet as soon as we receive your item and process it." data-ar="احجز الإرجاع في التطبيق خلال 7 أيام ويأخذه سائق من بابك مجاناً. يُضاف المبلغ إلى محفظة Range فور استلامنا القطعة ومعالجتها.">Book it in the app within 7 days and a rider collects it from your door for free. Your refund is added to your Range wallet as soon as we receive your item and process it.</p></details>
+      <details><summary data-en="I run a brand. How do I join?" data-ar="لدي ماركة. كيف أنضم؟">I run a brand. How do I join?</summary><p data-en="Get in touch through the For brands section and our team will contact you." data-ar="تواصل معنا عبر قسم الماركات وسيتواصل معك فريقنا.">Get in touch through the For brands section and our team will contact you.</p></details>
     </div>
   </div>
 </section>
@@ -448,9 +476,9 @@ footer .about{max-width:22em;margin-top:18px;font-size:15px}
 <footer>
   <div class="wrap">
     <div class="top">
-      <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="logo-w" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#ffffff"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#ffffff"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg><p class="about" data-en="Lebanese brands, delivered the same day. Made in Beirut by Range Marketplace SAL." data-ar="ماركات لبنانية، تصلك في نفس اليوم. صُنع في بيروت من Range Marketplace SAL.">Lebanese brands, delivered the same day. Made in Beirut by Range Marketplace SAL.</p></div>
+      <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="logo-w" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#ffffff"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#ffffff"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg><p class="about" data-en="Lebanese brands, delivered the same day." data-ar="ماركات لبنانية، تصلك في نفس اليوم.">Lebanese brands, delivered the same day.</p></div>
       <div><h4 data-en="Range" data-ar="Range">Range</h4><a href="#worlds" data-en="Shop" data-ar="تسوّق">Shop</a><a href="#how" data-en="How it works" data-ar="كيف يعمل">How it works</a><a href="#faq" data-en="Questions" data-ar="أسئلة">Questions</a><a href="/about/" data-en="About us" data-ar="من نحن">About us</a></div>
-      <div><h4 data-en="Work with us" data-ar="اعمل معنا">Work with us</h4><a href="#brands" data-en="Sell on Range" data-ar="بِع على Range">Sell on Range</a><a href="/courier/" data-en="Book a courier" data-ar="احجز توصيلة">Book a courier</a><a href="mailto:support@rangelebanon.com" data-en="Contact" data-ar="تواصل معنا">Contact</a></div>
+      <div><h4 data-en="Work with us" data-ar="اعمل معنا">Work with us</h4><a href="#brands" data-en="Sell on Range" data-ar="بِع على Range">Sell on Range</a><a href="mailto:support@rangelebanon.com" data-en="Contact" data-ar="تواصل معنا">Contact</a></div>
       <div><h4 data-en="Legal" data-ar="قانوني">Legal</h4><a href="/privacy/" data-en="Privacy" data-ar="الخصوصية">Privacy</a><a href="/terms/" data-en="Terms" data-ar="الشروط">Terms</a><a href="/delete-account/" data-en="Delete your account" data-ar="احذف حسابك">Delete your account</a><a href="/support/" data-en="Support" data-ar="الدعم">Support</a></div>
     </div>
     <p class="about" style="max-width:none;margin:36px 0 18px">support@rangelebanon.com · Beirut, Lebanon</p>
