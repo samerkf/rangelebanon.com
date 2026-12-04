@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rangelebanon.customer",
+      "sha256_cert_fingerprints": [
+        "08:8F:30:29:72:65:E0:A8:D5:1B:A6:85:6B:5E:70:66:8D:58:B1:7F:48:7E:7B:4D:92:5B:3E:B3:63:AE:40:E5"
+      ]
+    }
+  }
+]
