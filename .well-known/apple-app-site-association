@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "FCY55399B8.com.rangelebanon.customer"
+        ],
+        "components": [
+          {
+            "/": "/r/*"
+          },
+          {
+            "/": "/product/*"
+          },
+          {
+            "/": "/s/*"
+          }
+        ]
+      }
+    ]
+  }
+}
