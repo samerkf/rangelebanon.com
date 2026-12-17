@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ride with Range</title>
+<meta name="description" content="Deliver Lebanese brands with Range: $0.40 a trip plus $0.20 a road km, 100% of tips, paid every Monday. No salary, you choose your hours.">
+<meta name="theme-color" content="#2d2a5e">
+<meta property="og:title" content="Ride with Range">
+<meta property="og:description" content="Every trip pays. Every tip is yours. Paid every Monday.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rangelebanon.com/riders/">
+<link rel="canonical" href="https://rangelebanon.com/riders/">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syncopate:wght@700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{--navy:#2d2a5e;--navy-2:#1d1b40;--navy-3:#141331;--bg:#fcfbfd;--card:#fff;--ink:#2d2a5e;--muted:#5f6374;--line:#e6e8ee;--soft:#eceef5;--ok:#1f7a4d;--ok-soft:#e1f4ea;
+--sans:"Figtree",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Syncopate","Figtree",sans-serif;--ar:"Tajawal",system-ui,sans-serif;--max:1040px}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#15151c;--card:#1f1f28;--ink:#eceef5;--muted:#a3a7b8;--line:#34353f;--soft:#2a2b38;--ok:#7fd3a6;--ok-soft:#1c3328}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+p{margin:0}
+.label{font:700 11px/1.3 var(--label);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:72px}
+.nav .logo svg{height:20px;width:auto;display:block}
+.nav .logo svg.logo-nd{display:none}
+@media (prefers-color-scheme:dark){.nav .logo svg.logo-n{display:none}.nav .logo svg.logo-nd{display:block}}
+.lang{margin-inline-start:auto;font:600 14px var(--sans);color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.hero{background:radial-gradient(120% 140% at 100% 0%,#3b3874 0%,#2d2a5e 45%,#1d1b40 100%);color:#fff;border-radius:32px;padding:56px 48px;margin-top:8px}
+.hero .label{color:#c9cff0}
+.hero .area{color:#c9cff0;font-size:15px;margin-top:10px;max-width:52ch}
+.hero h1{font-size:clamp(40px,6.4vw,72px);line-height:1;letter-spacing:-.04em;margin-top:26px}
+.hero .sub{font-size:19px;color:#dfe3ee;max-width:46ch;margin-top:18px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#fff;color:var(--navy);font:600 17px/1 var(--sans);padding:17px 26px;border-radius:999px;text-decoration:none}
+.cta svg,.cta2 svg{width:20px;height:20px;fill:currentColor}
+.cta2{display:inline-flex;align-items:center;gap:10px;margin-top:22px;border:1.5px solid var(--ink);color:var(--ink);font:600 16px/1 var(--sans);padding:15px 24px;border-radius:999px;text-decoration:none}
+section{margin-top:72px}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.05;margin-top:12px}
+.lede{color:var(--muted);max-width:62ch;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 24px}
+.big{font:700 clamp(40px,5vw,56px)/1 var(--sans);letter-spacing:-.03em}
+.big.ok{color:var(--ok)}
+.card .k{font-weight:600;margin-top:14px;font-size:16px}
+.card .d{color:var(--muted);margin-top:6px;font-size:15px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;margin-top:26px;display:grid;grid-template-columns:1fr 1.1fr;gap:28px}
+.ins{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+.ins label{display:grid;gap:8px;font-size:14px;font-weight:600;color:var(--muted)}
+.ins input{font:600 20px var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;width:100%;text-align:start}
+.res{background:var(--soft);border-radius:20px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+.res .k{font-size:14px;color:var(--muted);font-weight:600}
+.res .v{font:700 34px/1.1 var(--sans);margin-top:6px;letter-spacing:-.02em}
+.res .v.ok{color:var(--ok)}
+.note{font-size:14px;color:var(--muted);margin-top:14px;grid-column:1/-1}
+.rules{margin-top:26px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card)}
+.rules .row{display:grid;grid-template-columns:1fr 1fr}
+.rules .row>div{padding:18px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
+.rules .row>div+div{border-inline-start:1px solid var(--line)}
+.rules .head>div{border-top:0;font-weight:700;color:var(--ink);background:var(--soft)}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.ic{position:relative;width:56px;height:56px;border-radius:16px;background:var(--soft);display:grid;place-items:center;color:var(--ink)}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ic b{position:absolute;top:-6px;inset-inline-end:-6px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:700 13px/24px var(--sans);text-align:center}
+.steps h3{font-size:20px;padding-top:4px}
+.steps p{color:var(--muted);margin-top:4px}
+.steps .stores{margin-top:14px}
+.stores{display:flex;flex-wrap:wrap;gap:10px}
+.store{display:inline-flex;align-items:center;gap:10px;background:var(--navy-3,#141331);color:#fff;text-decoration:none;border-radius:14px;padding:8px 16px;min-height:52px;min-width:164px}
+.store svg{width:22px;height:22px;flex:none;fill:currentColor}
+.store small{display:block;font-size:11px;line-height:1.2;opacity:.78}
+.store span{display:block;font-weight:700;font-size:16px;line-height:1.2;white-space:nowrap;font-family:"Figtree",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){.store{background:#eceef5;color:#15151c}.ic b{background:#c9cff0;color:#15151c}}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{list-style:none;cursor:pointer;font-weight:600;font-size:19px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:11px;height:11px;flex:none;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-6px;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(225deg);margin-top:6px}
+.faq p{color:var(--muted);margin-top:10px;max-width:62ch}
+.again{text-align:center;margin-top:72px}
+.again p{color:var(--muted);margin-top:10px}
+.fine{font-size:13px;color:var(--muted);margin:40px 0 0;border-top:1px solid var(--line);padding-top:16px}
+footer{background:var(--navy-3);color:#c9cff0;padding:64px 0 36px;margin-top:64px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer svg{height:22px;width:auto}
+footer h4{font:700 11px var(--label);letter-spacing:.2em;color:#fff;margin:0 0 16px;text-transform:uppercase}
+footer a{display:block;text-decoration:none;color:#c9cff0;margin-bottom:10px;font-size:15px}
+footer a:hover{color:#fff}
+footer .about{max-width:22em;margin-top:18px;font-size:15px}
+footer .bottom{border-top:1px solid rgba(201,207,240,.16);margin-top:48px;padding-top:24px;font-size:13px}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{display:grid;place-items:center;width:40px;height:40px;margin:0;border-radius:50%;border:1px solid rgba(201,207,240,.28);color:#c9cff0}
+.social a:hover{color:#fff;border-color:#fff}
+.social svg{width:18px;height:18px;fill:currentColor}
+[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .cta,[dir=rtl] .cta2,[dir=rtl] summary,[dir=rtl] .lang{font-family:var(--ar);letter-spacing:0}
+[dir=rtl] .label,[dir=rtl] footer h4{font-family:var(--ar);letter-spacing:0;font-size:13px;text-transform:none}
+/* Amounts read left to right in both languages ("+$0.50", never "0.50$+"). */
+.num{direction:ltr;unicode-bidi:isolate}[dir=rtl] .num{text-align:right}
+[dir=rtl] .hero h1{line-height:1.2}
+[dir=rtl] .big,[dir=rtl] .res .v,[dir=rtl] .ins input{font-family:var(--sans)}
+:focus-visible{outline:3px solid #8e93c8;outline-offset:2px}
+@media (max-width:860px){.calc{grid-template-columns:1fr;padding:20px}.rules .row{grid-template-columns:1fr}.rules .row>div+div{border-inline-start:0;border-top:1px dashed var(--line)}footer .top{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.wrap{padding:0 16px}.hero{padding:36px 22px;border-radius:26px}.hero .sub{font-size:17px}.ins,.res{grid-template-columns:1fr 1fr}.res .v{font-size:28px}.steps li{grid-template-columns:48px 1fr;gap:14px;padding:16px}.ic{width:48px;height:48px}section{margin-top:56px}footer .top{grid-template-columns:1fr}.rules .head{display:none}}
+@media (prefers-reduced-motion:reduce){.faq summary::after{transition:none}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="/" aria-label="Range"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="logo-n" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#2d2a5e"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#2d2a5e"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="logo-nd" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#ffffff"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#ffffff"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg></a>
+  <button class="lang" id="lang" type="button" lang="ar">عربي</button>
+</div></nav>
+<main class="wrap">
+  <header class="hero">
+    <span class="label" data-en="Ride with Range" data-ar="اشتغل سائق مع Range">Ride with Range</span>
+    <p class="area" data-en="Beirut, Hazmieh, the coast up to Jounieh (including Ghazir and Tabarja) and the Metn up to Bikfaya and Baabdat" data-ar="بيروت، والحازمية، والساحل حتى جونية (مع غزير وطبرجا)، والمتن حتى بكفيا وبعبدات">Beirut, Hazmieh, the coast up to Jounieh (including Ghazir and Tabarja) and the Metn up to Bikfaya and Baabdat</p>
+    <h1 data-en="Every trip pays. Every tip is yours." data-ar="كل توصيلة إلها أجر. وكل بقشيش إلك.">Every trip pays. Every tip is yours.</h1>
+    <p class="sub" data-en="Range delivers Lebanese brands the same day, from one warehouse and the brands' shops. One rider carries the whole order, you see your pay before you accept, and you get paid every Monday." data-ar="بيوصّل Range ماركات لبنانية بنفس اليوم، من مستودع واحد ومن محلات الماركات. سائق واحد بيحمل الطلب كلّه، بتشوف أجرك قبل ما تقبل، وبتقبض كل يوم اثنين.">Range delivers Lebanese brands the same day, from one warehouse and the brands' shops. One rider carries the whole order, you see your pay before you accept, and you get paid every Monday.</p>
+    <a class="cta" href="https://wa.me/96171066849?text=Hi%20Range%2C%20I%20want%20to%20ride%20with%20Range.%20My%20name%20is%20...%20and%20I%20live%20in%20..." data-href-en="https://wa.me/96171066849?text=Hi%20Range%2C%20I%20want%20to%20ride%20with%20Range.%20My%20name%20is%20...%20and%20I%20live%20in%20..." data-href-ar="https://wa.me/96171066849?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Range%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B4%D8%AA%D8%BA%D9%84%20%D8%B3%D8%A7%D8%A6%D9%82%20%D9%85%D8%B9%20Range.%20%D8%A7%D8%B3%D9%85%D9%8A%20...%20%D9%88%D8%B3%D8%A7%D9%83%D9%86%20%D8%A8..." target="_blank" rel="noopener"><span data-en="Apply on WhatsApp" data-ar="قدّم عبر واتساب">Apply on WhatsApp</span></a>
+  </header>
+
+  <section aria-labelledby="pay">
+    <span class="label" data-en="The pay" data-ar="الأجر">The pay</span>
+    <h2 id="pay" data-en="The numbers, no small print" data-ar="الأرقام، بلا كلام صغير">The numbers, no small print</h2>
+    <p class="lede" data-en="The same numbers are in the Range Driver app, under Me, How pay works. When Range changes one, the app shows it first." data-ar="نفس الأرقام موجودة بتطبيق Range Driver، تحت أنا، كيف يُحسب الأجر. وإذا غيّر Range رقم، بيبيّنه التطبيق أول شي.">The same numbers are in the Range Driver app, under Me, How pay works. When Range changes one, the app shows it first.</p>
+    <div class="grid">
+      <div class="card"><div class="big num">$0.40</div><div class="k" data-en="Per trip, plus $0.20 a road km" data-ar="لكل توصيلة، زائد 0.20$ لكل كيلومتر طريق">Per trip, plus $0.20 a road km</div><div class="d" data-en="Road distance from the pickup to the door, up to $3 a trip. Whatever the shopper paid for delivery, this is what you earn." data-ar="مسافة الطريق من نقطة الاستلام للباب، لحد 3$ للتوصيلة. مهما دفع الزبون للتوصيل، هيدا أجرك.">Road distance from the pickup to the door, up to $3 a trip. Whatever the shopper paid for delivery, this is what you earn.</div></div>
+      <div class="card"><div class="big ok num">100%</div><div class="k" data-en="Of tips" data-ar="من البقشيش">Of tips</div><div class="d" data-en="Card, Whish or cash at the door: the tip is yours, in full, on your Money tab the same day." data-ar="بطاقة أو Whish أو كاش عالباب: البقشيش إلك كامل، على صفحة المال بنفس اليوم.">Card, Whish or cash at the door: the tip is yours, in full, on your Money tab the same day.</div></div>
+      <div class="card"><div class="big num">+$0.50</div><div class="k" data-en="Each extra pickup in the same order" data-ar="لكل استلام إضافي بنفس الطلب">Each extra pickup in the same order</div><div class="d" data-en="One order from two shops? You collect both and earn $0.50 for the second pickup, on top of the trip pay." data-ar="طلب من محلّين؟ بتستلم من الاثنين وبتاخد 0.50$ عالاستلام التاني، فوق أجر التوصيلة.">One order from two shops? You collect both and earn $0.50 for the second pickup, on top of the trip pay.</div></div>
+      <div class="card"><div class="big" data-en="Monday" data-ar="الاثنين">Monday</div><div class="k" data-en="Paid every week" data-ar="الدفع كل أسبوع">Paid every week</div><div class="d" data-en="By Whish, OMT or cash at the office, with every trip, extra pickup and tip listed on your Money tab." data-ar="عبر Whish أو OMT أو كاش بالمكتب، مع كل توصيلة واستلام إضافي وبقشيش مسجّل على صفحة المال.">By Whish, OMT or cash at the office, with every trip, extra pickup and tip listed on your Money tab.</div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="week">
+    <span class="label" data-en="A week" data-ar="أسبوع">A week</span>
+    <h2 id="week" data-en="What a normal week looks like" data-ar="كيف بيكون أسبوع عادي">What a normal week looks like</h2>
+    <div class="calc">
+      <div class="ins">
+        <label><span data-en="Trips a day" data-ar="توصيلات باليوم">Trips a day</span><input id="trips" type="number" inputmode="decimal" dir="ltr" min="1" max="40" step="1" value="12"></label>
+        <label><span data-en="Days a week" data-ar="أيام بالأسبوع">Days a week</span><input id="days" type="number" inputmode="decimal" dir="ltr" min="1" max="7" step="1" value="6"></label>
+        <label><span data-en="Average road km per trip" data-ar="معدّل كيلومترات الطريق للتوصيلة">Average road km per trip</span><input id="km" type="number" inputmode="decimal" dir="ltr" min="1" max="30" step="0.5" value="5"></label>
+        <label><span data-en="Tips a day ($)" data-ar="بقشيش باليوم ($)">Tips a day ($)</span><input id="tips" type="number" inputmode="decimal" dir="ltr" min="0" max="100" step="1" value="6"></label>
+      </div>
+      <div class="res">
+        <div><div class="k" data-en="Per trip" data-ar="للتوصيلة">Per trip</div><div class="v num" id="r-trip" aria-live="polite"></div></div>
+        <div><div class="k" data-en="A day" data-ar="باليوم">A day</div><div class="v num" id="r-day" aria-live="polite"></div></div>
+        <div><div class="k" data-en="A week, paid Monday" data-ar="بالأسبوع، بينقبض يوم الاثنين">A week, paid Monday</div><div class="v num ok" id="r-week" aria-live="polite"></div></div>
+        <div><div class="k" data-en="Each extra pickup, on top" data-ar="كل استلام إضافي، فوق هيدا">Each extra pickup, on top</div><div class="v num" id="r-extra" aria-live="polite"></div></div>
+      </div>
+      <p class="note" data-en="An example, before extra pickups. Range may sometimes offer extra pay for a period; the app shows it. You agree your blocks with Range on WhatsApp each week, and you choose them." data-ar="مثال، قبل الاستلامات الإضافية. أحياناً بيقدّم Range أجر إضافي لفترة، وبيبيّنه التطبيق. كل أسبوع بتتفق مع Range على واتساب على أوقاتك، وإنت بتختارها.">An example, before extra pickups. Range may sometimes offer extra pay for a period; the app shows it. You agree your blocks with Range on WhatsApp each week, and you choose them.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules">
+    <span class="label" data-en="The rules" data-ar="القواعد">The rules</span>
+    <h2 id="rules" data-en="Fair both ways" data-ar="عدل من الطرفين">Fair both ways</h2>
+    <div class="rules" role="table">
+      <div class="row head" role="row"><div role="columnheader" data-en="You" data-ar="إنت">You</div><div role="columnheader">Range</div></div>
+      <div class="row" role="row"><div role="cell" data-en="One rider per order: $0.50 more for each extra pickup in the same order. You see the pay, the pickup and the drop area before you tap Accept." data-ar="سائق واحد لكل طلب: 0.50$ زيادة على كل استلام إضافي بنفس الطلب. بتشوف الأجر ومكان الاستلام ومنطقة التسليم قبل ما تضغط اقبل.">One rider per order: $0.50 more for each extra pickup in the same order. You see the pay, the pickup and the drop area before you tap Accept.</div><div role="cell" data-en="Range pays on road km, not on the shopper's bill, so a free delivery order still pays you." data-ar="بيدفع Range على كيلومترات الطريق، مش على فاتورة الزبون، يعني حتى طلب التوصيل المجاني بيدفعلك.">Range pays on road km, not on the shopper's bill, so a free delivery order still pays you.</div></div>
+      <div class="row" role="row"><div role="cell" data-en="You can give a job back before pickup, with a reason, three times a week for free. After pickup, call Range." data-ar="فيك ترجّع طلب قبل الاستلام، مع سبب، 3 مرات بالأسبوع ببلاش. بعد الاستلام، اتصل بـ Range.">You can give a job back before pickup, with a reason, three times a week for free. After pickup, call Range.</div><div role="cell" data-en="Range never fines a rider. There is no rank bonus at launch." data-ar="ما بيغرّم Range أي سائق. ما في مكافأة ترتيب عند الإطلاق.">Range never fines a rider. There is no rank bonus at launch.</div></div>
+      <div class="row" role="row"><div role="cell" data-en="Ask for the customer's delivery code at the door, and hand in all your cash the same evening by 21:00: at the office, counted in front of you with a signed slip, or by Whish or OMT." data-ar="اطلب رمز التسليم من الزبون عالباب، وسلّم كل الكاش بنفس المسا قبل الساعة 21:00: بالمكتب، بينعدّ قدّامك مع وصل موقّع، أو عبر Whish أو OMT.">Ask for the customer's delivery code at the door, and hand in all your cash the same evening by 21:00: at the office, counted in front of you with a signed slip, or by Whish or OMT.</div><div role="cell" data-en="Range shows the cash due in dollars and lira at the fixed rate, rounded to the nearest LBP 5,000, and pays the Whish or OMT transfer fee." data-ar="بيورجيك Range الكاش المطلوب بالدولار والليرة عالسعر الثابت، مدوّر لأقرب 5,000 ليرة، وبيدفع رسم تحويل Whish أو OMT.">Range shows the cash due in dollars and lira at the fixed rate, rounded to the nearest LBP 5,000, and pays the Whish or OMT transfer fee.</div></div>
+      <div class="row" role="row"><div role="cell" data-en="Keep your papers and helmet in order: they are checked when you sign up, with a new police record every 12 months." data-ar="خلّي أوراقك وخوذتك مضبوطين: منشيّك عليهم وقت التسجيل، وسجل عدلي جديد كل 12 شهر.">Keep your papers and helmet in order: they are checked when you sign up, with a new police record every 12 months.</div><div role="cell" data-en="Range pays every Monday, cash at the office, Whish or OMT, with the week's lines on your Money tab." data-ar="بيدفعلك Range كل يوم اثنين، كاش بالمكتب أو عبر Whish أو OMT، مع تفاصيل الأسبوع على صفحة المال.">Range pays every Monday, cash at the office, Whish or OMT, with the week's lines on your Money tab.</div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="start">
+    <span class="label" data-en="Getting started" data-ar="كيف تبلّش">Getting started</span>
+    <h2 id="start" data-en="Five steps" data-ar="خمس خطوات">Five steps</h2>
+    <ol class="steps">
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/></svg><b>1</b></span><div><h3 data-en="Message Range on WhatsApp" data-ar="راسل Range على واتساب">Message Range on WhatsApp</h3><p data-en="Your name and your area." data-ar="اسمك ومنطقتك.">Your name and your area.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5"/></svg><b>2</b></span><div><h3 data-en="Bring your papers" data-ar="جيب أوراقك">Bring your papers</h3><p data-en="ID, motorcycle licence, motorcycle papers, third-party insurance, a police record under 3 months old (renewed every 12 months) and a helmet. Fifteen minutes at the warehouse." data-ar="الهوية، رخصة الموتو، أوراق الموتو، تأمين ضد الغير، سجل عدلي عمره أقل من 3 أشهر (بيتجدّد كل 12 شهر) وخوذة. ربع ساعة بالمستودع.">ID, motorcycle licence, motorcycle papers, third-party insurance, a police record under 3 months old (renewed every 12 months) and a helmet. Fifteen minutes at the warehouse.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><b>3</b></span><div><h3 data-en="Install the Range Driver app" data-ar="نزّل تطبيق Range Driver">Install the Range Driver app</h3><p data-en="Big buttons, Arabic or English. It reads the job out loud if you want." data-ar="أزرار كبيرة، عربي أو إنكليزي. وبيقرالك الطلب بصوت عالي إذا بدك.">Big buttons, Arabic or English. It reads the job out loud if you want.</p><div class="stores">
+<a class="store" href="https://apps.apple.com/lb/app/range-driver/id6835444113" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><div><small data-en="Download on the" data-ar="تنزيل من">Download on the</small><span>App Store</span></div></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.rangelebanon.driver" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><div><small data-en="Get it on" data-ar="احصل عليه من">Get it on</small><span>Google Play</span></div></a>
+</div></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-7h5l3 7M13 10l-1.5-3.5H9"/></svg><b>4</b></span><div><h3 data-en="Ride along for one day" data-ar="رافق سائق يوم واحد">Ride along for one day</h3><p data-en="Paid. You learn the warehouse, the cash screen and the door photo." data-ar="مدفوع. بتتعلّم المستودع وشاشة الكاش وصورة الباب.">Paid. You learn the warehouse, the cash screen and the door photo.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v8"/><path d="M7 6.5a7 7 0 1 0 10 0"/></svg><b>5</b></span><div><h3 data-en="Go online" data-ar="صير متاح">Go online</h3><p data-en="Every free rider sees each job, and the first tap wins. Accept the ones you want." data-ar="كل سائق فاضي بيشوف كل طلب، وأول ضغطة بتربح. اقبل الطلبات اللي بدك ياها.">Every free rider sees each job, and the first tap wins. Accept the ones you want.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="faq" aria-labelledby="qs">
+    <span class="label" data-en="Questions" data-ar="أسئلة">Questions</span>
+    <h2 id="qs" data-en="Straight answers" data-ar="أجوبة واضحة">Straight answers</h2>
+    <details><summary data-en="Is there a salary?" data-ar="في معاش ثابت؟">Is there a salary?</summary><p data-en="No salary. Every trip pays $0.40 plus $0.20 a road km (up to $3), every extra pickup in the same order adds $0.50, and every tip is yours. Range may sometimes offer extra pay for a period; the app shows it." data-ar="لا، ما في معاش. كل توصيلة إلها 0.40$ زائد 0.20$ لكل كيلومتر طريق (لحد 3$)، كل استلام إضافي بنفس الطلب بيزيد 0.50$، وكل البقشيش إلك. أحياناً بيقدّم Range أجر إضافي لفترة، وبيبيّنه التطبيق.">No salary. Every trip pays $0.40 plus $0.20 a road km (up to $3), every extra pickup in the same order adds $0.50, and every tip is yours. Range may sometimes offer extra pay for a period; the app shows it.</p></details>
+    <details><summary data-en="Who pays for fuel?" data-ar="مين بيدفع البنزين؟">Who pays for fuel?</summary><p data-en="You do, like every rider in Lebanon. The per km pay follows the road distance." data-ar="إنت، متل كل سائق بلبنان. أجر الكيلومتر بيمشي حسب مسافة الطريق.">You do, like every rider in Lebanon. The per km pay follows the road distance.</p></details>
+    <details><summary data-en="What if the customer is not there?" data-ar="شو بصير إذا الزبون مش موجود؟">What if the customer is not there?</summary><p data-en="Call from the app when you arrive: 3 calls and 10 minutes at the door. Then the app lets you tap Customer not here, and the order goes back to Range. You are paid for the trip." data-ar="اتصل من التطبيق لما توصل: 3 اتصالات و10 دقايق عالباب. بعدها بيخلّيك التطبيق تضغط الزبون مش هون، وبيرجع الطلب على Range. وبتقبض أجر التوصيلة.">Call from the app when you arrive: 3 calls and 10 minutes at the door. Then the app lets you tap Customer not here, and the order goes back to Range. You are paid for the trip.</p></details>
+    <details><summary data-en="When do I get the money?" data-ar="إيمتى بقبض؟">When do I get the money?</summary><p data-en="Every Monday, for the week before: cash at the office, Whish or OMT. The Money tab shows every line: trips, extra pickups and tips." data-ar="كل يوم اثنين، عن الأسبوع اللي قبله: كاش بالمكتب أو عبر Whish أو OMT. صفحة المال بتورجيك كل شي: التوصيلات والاستلامات الإضافية والبقشيش.">Every Monday, for the week before: cash at the office, Whish or OMT. The Money tab shows every line: trips, extra pickups and tips.</p></details>
+    <details><summary data-en="Can I work when I want?" data-ar="فيني إشتغل ساعة ما بدّي؟">Can I work when I want?</summary><p data-en="Yes. Each week you agree your blocks with Range on WhatsApp (10:00 to 15:00, 15:00 to 20:00 or 17:00 to 20:00). You choose them, nothing is compulsory." data-ar="إيه. كل أسبوع بتتفق مع Range على واتساب على أوقاتك (من 10:00 لـ 15:00، من 15:00 لـ 20:00 أو من 17:00 لـ 20:00). إنت بتختارها، وما في شي إجباري.">Yes. Each week you agree your blocks with Range on WhatsApp (10:00 to 15:00, 15:00 to 20:00 or 17:00 to 20:00). You choose them, nothing is compulsory.</p></details>
+  </section>
+
+  <div class="again">
+    <h2 data-en="Ready to ride?" data-ar="جاهز تشتغل معنا؟">Ready to ride?</h2>
+    <p data-en="Send your name and your area. Range replies on WhatsApp." data-ar="ابعت اسمك ومنطقتك. بيرد عليك Range على واتساب.">Send your name and your area. Range replies on WhatsApp.</p>
+    <a class="cta2" href="https://wa.me/96171066849?text=Hi%20Range%2C%20I%20want%20to%20ride%20with%20Range.%20My%20name%20is%20...%20and%20I%20live%20in%20..." data-href-en="https://wa.me/96171066849?text=Hi%20Range%2C%20I%20want%20to%20ride%20with%20Range.%20My%20name%20is%20...%20and%20I%20live%20in%20..." data-href-ar="https://wa.me/96171066849?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Range%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%B4%D8%AA%D8%BA%D9%84%20%D8%B3%D8%A7%D8%A6%D9%82%20%D9%85%D8%B9%20Range.%20%D8%A7%D8%B3%D9%85%D9%8A%20...%20%D9%88%D8%B3%D8%A7%D9%83%D9%86%20%D8%A8..." target="_blank" rel="noopener"><span data-en="Apply on WhatsApp" data-ar="قدّم عبر واتساب">Apply on WhatsApp</span></a>
+  </div>
+
+  <p class="fine" data-en="Range Marketplace SAL. The numbers on this page are the pay rules of the Range Driver app and can change with notice in the app." data-ar="شركة Range Marketplace SAL. الأرقام على هالصفحة هي قواعد الأجر بتطبيق Range Driver، وفيها تتغيّر مع إشعار بالتطبيق.">Range Marketplace SAL. The numbers on this page are the pay rules of the Range Driver app and can change with notice in the app.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="logo-w" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#ffffff"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#ffffff"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg><p class="about" data-en="Lebanese brands, delivered the same day." data-ar="ماركات لبنانية تصلك بنفس اليوم.">Lebanese brands, delivered the same day.</p></div>
+      <div><h4 data-en="Range" data-ar="Range">Range</h4><a href="/#worlds" data-en="Shop" data-ar="تسوّق">Shop</a><a href="/#how" data-en="How it works" data-ar="كيف تطلب؟">How it works</a><a href="/#faq" data-en="Questions" data-ar="الأسئلة الشائعة">Questions</a><a href="/about/" data-en="About us" data-ar="من نحن">About us</a></div>
+      <div><h4 data-en="Work with us" data-ar="اعمل معنا">Work with us</h4><a href="/#brands" data-en="Sell on Range" data-ar="ابدأ البيع على Range">Sell on Range</a><a href="/riders/" data-en="Ride with Range" data-ar="اعمل سائقاً مع Range">Ride with Range</a><a href="https://wa.me/96171066849?text=Hi%20Range%2C%20" data-href-en="https://wa.me/96171066849?text=Hi%20Range%2C%20" data-href-ar="https://wa.me/96171066849?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Range%D8%8C%20" target="_blank" rel="noopener" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a><a href="tel:+96171066849" data-html="1" data-en="Call +961 71 066 849" data-ar="اتصل على &lt;span dir=&quot;ltr&quot;&gt;+961 71 066 849&lt;/span&gt;">Call +961 71 066 849</a><a href="mailto:support@rangelebanon.com" data-en="Email" data-ar="البريد الإلكتروني">Email</a></div>
+      <div><h4 data-en="Legal" data-ar="معلومات قانونية">Legal</h4><a href="/privacy/" data-en="Privacy" data-ar="الخصوصية">Privacy</a><a href="/terms/" data-en="Terms" data-ar="الشروط">Terms</a><a href="/delete-account/" data-en="Delete your account" data-ar="احذف حسابك">Delete your account</a><a href="/support/" data-en="Support" data-ar="الدعم">Support</a></div>
+    </div>
+    <p class="about" style="max-width:none;margin:36px 0 18px"><bdi dir="ltr">support@rangelebanon.com</bdi><span data-en=", " data-ar="، ">, </span><bdi dir="ltr">+961 71 066 849</bdi><span data-en=", Beirut, Lebanon" data-ar="، بيروت، لبنان">, Beirut, Lebanon</span></p>
+    <div class="bottom"><bdi dir="ltr">© 2026 Range Marketplace SAL</bdi></div>
+  </div>
+</footer>
+<script>
+(function(){
+  var PAY={"baseUsd":0.4,"perKmUsd":0.2,"capUsd":3,"extraPickupUsd":0.5};
+  var q=new URLSearchParams(location.search).get("lang");
+  var lang=q==="ar"||q==="en"?q:(/^ar/i.test(navigator.language||"")?"ar":"en");
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+  function fmt(v){return "$"+(Number.isInteger(v)?String(v):v.toFixed(2))}
+  function calc(){
+    var trip=Math.min(PAY.capUsd,PAY.baseUsd+PAY.perKmUsd*n("km"));
+    trip=Math.round(trip*100)/100;
+    var day=trip*n("trips")+n("tips");
+    document.getElementById("r-trip").textContent=fmt(trip);
+    document.getElementById("r-day").textContent=fmt(Math.round(day));
+    document.getElementById("r-week").textContent=fmt(Math.round(day*n("days")));
+    document.getElementById("r-extra").textContent="+"+fmt(PAY.extraPickupUsd);
+  }
+  function apply(){
+    document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    document.title=lang==="ar"?"اشتغل سائق مع Range":"Ride with Range";
+    document.querySelectorAll("[data-en]").forEach(function(el){var v=el.getAttribute("data-"+lang);if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v});
+    document.querySelectorAll("[data-href-en]").forEach(function(el){el.href=el.getAttribute("data-href-"+lang)});
+    var b=document.getElementById("lang");b.textContent=lang==="ar"?"English":"عربي";b.setAttribute("lang",lang==="ar"?"en":"ar");
+    calc();
+  }
+  ["trips","days","km","tips"].forEach(function(id){document.getElementById(id).addEventListener("input",calc)});
+  document.getElementById("lang").addEventListener("click",function(){lang=lang==="ar"?"en":"ar";apply()});
+  apply();
+})();
+</script>
+</body>
+</html>

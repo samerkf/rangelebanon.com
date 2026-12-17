@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Range creator page</title><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f3f8;--card:#fff;--ink:#2d2a5e;--muted:#5f6374;--line:#e6e8ee;--soft:#eceef5;--good:#1d7a4a;--warn:#9a5b00;--bad:#b42318}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#15151c;--card:#1f1f28;--ink:#eceef5;--muted:#a3a7b8;--line:#34353f;--soft:#2a2b38;--good:#6fd39b;--warn:#f1b65c;--bad:#f59a8f}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[dir=rtl] body,[dir=rtl] button{font-family:"Tajawal","Figtree",system-ui,sans-serif}
+.band{position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(80% 120% at 100% 0%,rgba(132,126,214,.32) 0%,rgba(132,126,214,0) 60%),linear-gradient(170deg,#2d2a5e 0%,#1d1b40 100%)}
+.in{position:relative;max-width:640px;margin:0 auto;padding:18px 16px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;height:44px;margin-bottom:18px}
+.top svg{height:19px!important;width:auto;display:block}
+.lang{font:600 14px/1 "Tajawal","Figtree",system-ui,sans-serif;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.26);border-radius:999px;padding:9px 15px 8px;cursor:pointer;min-height:36px}
+.lang[lang=en]{font-family:"Figtree",system-ui,sans-serif}
+.hero{color:#fff;margin:0 2px 18px}
+.hero h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em;font-weight:700}
+[dir=rtl] .hero h1{letter-spacing:0;line-height:1.35}
+.hero p{margin:0;color:rgba(255,255,255,.78)}
+.codes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#fff;border-radius:999px;padding:6px 12px;font:700 15px/1.2 "Figtree",system-ui,sans-serif;letter-spacing:.06em;direction:ltr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 18px;margin-top:14px}
+.card h2{font-size:17px;margin:0 0 10px;font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.lvl{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lvl strong{font-size:24px;font-weight:700}
+.bar{height:8px;border-radius:999px;background:var(--soft);overflow:hidden;margin:12px 0 6px}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:999px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.tile>small{display:block;color:var(--muted);font-size:13px;line-height:1.3}
+.tile>b{display:block;font-size:24px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.tile>span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0}
+.rows .v{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows .k{min-width:0}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 8px;background:var(--soft);color:var(--ink);margin-inline-start:6px}
+.tag.good{color:var(--good)}.tag.warn{color:var(--warn)}.tag.bad{color:var(--bad)}
+.note{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14px;margin-top:12px}
+.state{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 20px;text-align:center}
+.state button{margin-top:14px;background:var(--ink);color:var(--card);border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:15px;cursor:pointer;min-height:44px}
+.foot{text-align:center;font-size:13px;color:var(--muted);margin-top:22px}
+.foot a{color:var(--muted)}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+@media (min-width:560px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.hero h1{font-size:30px}}
+</style></head><body>
+<div class="band" aria-hidden="true"></div>
+<div class="in">
+<div class="top"><a href="/" aria-label="Range"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-164.9 -1538.9 13048.6 1703.8" class="cr-logo" role="img" aria-label="Range" style="height:22px;width:auto"><g transform="translate(-200.78,-1545.75) scale(17.1750)" fill="#ffffff"><path d="M 58.60 43.02 L 58.14 42.89 L 47.97 42.96 L 45.98 43.09 L 37.01 44.09 L 32.96 44.88 L 31.96 45.22 L 30.70 45.42 L 28.97 45.95 L 27.38 46.28 L 22.26 48.14 L 18.34 50.07 L 16.41 51.33 L 14.95 52.52 L 13.55 53.92 L 12.76 55.05 L 11.96 56.91 L 11.69 58.44 L 11.69 87.01 L 11.96 88.01 L 12.56 88.87 L 13.82 89.73 L 15.08 90.00 L 32.23 90.00 L 33.09 89.73 L 33.49 89.20 L 33.55 88.60 L 31.96 82.23 L 31.69 80.56 L 30.43 75.25 L 29.83 71.93 L 29.30 66.48 L 29.37 62.82 L 29.83 59.77 L 30.50 57.77 L 31.83 55.05 L 33.16 53.39 L 34.62 51.93 L 36.08 50.73 L 39.00 48.87 L 41.86 47.48 L 43.46 46.81 L 47.84 45.48 L 52.69 44.35 L 57.28 43.75 L 58.60 43.29 Z M 14.42 13.06 L 13.42 14.19 L 12.62 15.45 L 11.96 17.18 L 11.69 18.70 L 11.69 37.24 L 11.89 37.71 L 12.23 37.91 L 14.09 37.91 L 20.86 37.51 L 26.91 37.51 L 38.54 38.11 L 43.65 38.70 L 45.98 38.84 L 51.10 39.57 L 57.08 40.76 L 59.67 41.56 L 60.73 42.09 L 61.46 42.89 L 61.46 43.36 L 60.86 44.09 L 59.67 44.75 L 54.49 46.81 L 50.56 48.87 L 48.44 50.20 L 46.31 51.79 L 44.98 53.06 L 43.99 54.32 L 42.52 57.11 L 42.06 59.57 L 42.13 60.90 L 42.52 62.82 L 43.99 66.21 L 45.85 69.14 L 49.37 73.52 L 61.73 86.61 L 64.05 88.94 L 64.65 89.34 L 65.65 89.80 L 67.18 90.00 L 85.32 89.93 L 86.11 89.73 L 87.18 89.07 L 87.77 88.34 L 88.17 87.54 L 88.31 86.21 L 88.11 85.02 L 87.57 83.95 L 86.91 83.09 L 77.48 73.72 L 72.96 69.60 L 67.57 65.02 L 63.85 62.16 L 62.39 61.23 L 61.79 60.56 L 61.79 60.37 L 62.26 60.03 L 64.25 59.83 L 66.58 59.24 L 68.70 58.50 L 72.56 56.58 L 75.42 54.65 L 77.54 52.72 L 80.27 49.53 L 81.93 46.88 L 83.46 43.42 L 84.25 40.90 L 84.85 37.24 L 84.85 32.33 L 84.32 29.07 L 83.59 26.48 L 82.13 23.16 L 80.73 20.83 L 78.47 18.04 L 76.94 16.58 L 74.68 14.85 L 72.76 13.59 L 70.50 12.46 L 66.45 11.06 L 63.19 10.33 L 60.53 10.07 L 21.20 10.00 L 19.47 10.27 L 17.54 10.93 L 16.15 11.66 Z "  fill-rule="evenodd"/></g><g transform="translate(1719.25,0) scale(1,-1)" fill="#ffffff"><path transform="translate(0.0,0)" d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z"/><path transform="translate(2260.6,0)" d="M1319 260H553L424 0H10L729 1374H1143L1862 0H1448ZM686 528H1188L938 1034Z"/><path transform="translate(4501.3,0)" d="M1513 0 586 944V0H215V1374H618L1546 426V1374H1915V0Z"/><path transform="translate(6999.9,0)" d="M1100 1409Q1302 1409 1475.5 1374.5Q1649 1340 1794 1286V950Q1737 982 1665.5 1012.0Q1594 1042 1510.0 1065.0Q1426 1088 1330.0 1102.0Q1234 1116 1128 1116Q996 1116 898.0 1097.0Q800 1078 730.0 1046.0Q660 1014 615.0 971.5Q570 929 544.0 881.0Q518 833 508.0 783.0Q498 733 498 686Q498 645 506.5 597.0Q515 549 538.5 501.0Q562 453 604.0 409.0Q646 365 713.5 331.0Q781 297 876.0 276.5Q971 256 1102 256Q1168 256 1217.0 260.0Q1266 264 1306.5 271.0Q1347 278 1382.5 288.0Q1418 298 1456 309V475H1040V776H1827V74Q1753 49 1661.5 28.5Q1570 8 1472.5 -6.5Q1375 -21 1277.0 -29.0Q1179 -37 1092 -37Q957 -37 833.0 -19.0Q709 -1 601.5 36.5Q494 74 405.5 132.0Q317 190 254.5 270.0Q192 350 157.5 453.5Q123 557 123 686Q123 814 159.0 918.0Q195 1022 259.5 1102.0Q324 1182 414.5 1240.0Q505 1298 613.5 1335.5Q722 1373 845.5 1391.0Q969 1409 1100 1409Z"/><path transform="translate(9379.6,0)" d="M215 0V1374H1606V1081H596V854H1554V561H596V293H1620V0Z"/></g></svg></a><button class="lang" id="lang" type="button" lang="ar">عربي</button></div>
+<header class="hero" id="hero"><h1>Your Range creator page</h1></header>
+<main id="out" aria-live="polite"></main>
+</div>
+<script>(function(){
+  var API="https://utqcttpimkaiieilmbpd.supabase.co/functions/v1/creator-page",EMAIL="support@rangelebanon.com",DEMO={"ok":true,"page":{"name":"Maya","codes":["MAYA10"],"level":"silver","level_label":"Silver","next_level":"gold","next_level_label":"Gold","next_level_at":100,"real_customers":31,"sign_ups":118,"sign_ups_week":9,"real_customers_week":3,"waiting":2,"not_counted":{"same_device":3,"address_outside":1,"below_basket":2},"paused":false,"old_sign_ups":80,"old_converted":24,"pause_min_sign_ups":50,"pause_min_pct":15,"hold_days":7,"payout_min_usd_cents":1000,"held_usd_cents":1575,"payable_usd_cents":2350,"paid_usd_cents":9475,"last_payout":{"week_start":"2027-02-15","paid_usd_cents":2350,"paid_at":"2027-02-22T09:30:00Z"},"payouts":[{"week_start":"2027-02-15","kind":"results","bonus_ref":null,"computed_usd_cents":2350,"paid_usd_cents":2350,"status":"paid"},{"week_start":"2027-02-08","kind":"results","bonus_ref":null,"computed_usd_cents":5125,"paid_usd_cents":5125,"status":"paid"},{"week_start":"2027-02-08","kind":"bonus","bonus_ref":"milestone:25","computed_usd_cents":2000,"paid_usd_cents":2000,"status":"paid"}],"recent":[{"kind":"sign_up","earned_on":"2027-02-24","status":"held","reason":null,"amount_usd_cents":100,"multiplier":1,"paused":false},{"kind":"real_customer","earned_on":"2027-02-23","status":"held","reason":null,"amount_usd_cents":225,"multiplier":1,"paused":false},{"kind":"sign_up","earned_on":"2027-02-21","status":"payable","reason":null,"amount_usd_cents":100,"multiplier":1,"paused":false},{"kind":"real_customer","earned_on":"2027-02-19","status":"not_counted","reason":"below_basket","amount_usd_cents":225,"multiplier":1,"paused":false},{"kind":"sign_up","earned_on":"2027-02-10","status":"paid","reason":null,"amount_usd_cents":200,"multiplier":2,"paused":false},{"kind":"sign_up","earned_on":"2027-02-09","status":"not_counted","reason":"same_device","amount_usd_cents":200,"multiplier":2,"paused":false}],"month":{"month_no":1,"starts_on":"2027-02-09","ends_on":"2027-03-10","rank":4,"of":23,"top3_place":null},"double_rate_days":["2027-02-09","2027-02-10"],"levels":[{"level":"bronze","label":"Bronze","min_real_customers":0,"sign_up_usd_cents":75,"real_customer_usd_cents":175},{"level":"silver","label":"Silver","min_real_customers":25,"sign_up_usd_cents":100,"real_customer_usd_cents":225},{"level":"gold","label":"Gold","min_real_customers":100,"sign_up_usd_cents":125,"real_customer_usd_cents":275},{"level":"star","label":"Range Star","min_real_customers":500,"sign_up_usd_cents":150,"real_customer_usd_cents":350}],"generated_at":"2027-02-24T10:00:00Z"},"words":{"reasons":{"same_device":{"en":"same device","ar":"نفس الجهاز"},"address_outside":{"en":"address outside Range's zone","ar":"العنوان خارج منطقة توصيل Range"},"below_basket":{"en":"first order under USD 15","ar":"الطلب الأول أقل من 15 دولار"}},"levels":{"bronze":{"en":"Bronze","ar":"برونزي"},"silver":{"en":"Silver","ar":"فضي"},"gold":{"en":"Gold","ar":"ذهبي"},"star":{"en":"Range Star","ar":"نجم Range"}}}},W={"en":{"title":"Your Range creator page","hi":"Hi {name}","code":"Your code","codes":"Your codes","level":"Your level","toNext":"Real customers to reach {level}","more":"{n} more","top":"You are at the top level","rate":"{signUp} a sign-up, {real} a real customer","signUps":"Verified sign-ups","real":"Real customers","week":"This week","weekLine":"{s} sign-ups, {r} real customers","paidSoFar":"Paid so far","money":"Your money","held":"Waiting period","heldHint":"Every result waits {days} before it is paid.","next":"Next Monday payout","underMin":"Less than {min} moves to the next week.","lastPaid":"Last payout: {amount} on {date}","month":"Campaign month {m}","rank":"Your place: {rank} of {of}","noRank":"No real customer this month yet.","top3":"Top 3 this month: place {p}","paused":"Sign-up pay is paused: fewer than {pct}% of your older sign-ups became real customers ({conv} of {old}). Real customers are still paid.","waiting":"Sign-ups being checked","notCounted":"Not counted","results":"Latest results","none":"No sign-ups on your code yet.","sign_up":"Sign-up","real_customer":"Real customer","st_held":"Waiting","st_payable":"Next payout","st_paid":"Paid","st_not_counted":"Not counted","double":"Double rate","pausedRow":"Paused","payouts":"Payouts","weekFrom":"Week from {date}","bonus":"Bonus","milestone":"Milestone bonus, real customers: {n}","po_due":"To pay","po_paid":"Paid","po_void":"Stopped by Range","doubleDays":"Double rate days: {dates}","foot":"You see counts only. Range never shows you who signed up or ordered. These numbers are confidential.","ask":"Questions? Write to {email}","updated":"Updated {time}","loading":"Loading your numbers","badLink":"This link does not work. Ask your coordinator for a new one.","offline":"No connection. Check your internet and try again.","busy":"Too many tries. Wait a minute and try again.","retry":"Try again","lang":"عربي"},"ar":{"title":"صفحتك كصانع محتوى على Range","hi":"أهلاً {name}","code":"كودك","codes":"أكوادك","level":"مستواك","toNext":"الزبائن الفعليون حتى مستوى {level}","more":"باقي {n}","top":"وصلت إلى أعلى مستوى","rate":"{signUp} لكل تسجيل، {real} لكل زبون فعلي","signUps":"تسجيلات مؤكدة","real":"زبائن فعليون","week":"هذا الأسبوع","weekLine":"التسجيلات: {s}، الزبائن الفعليون: {r}","paidSoFar":"المدفوع حتى الآن","money":"أرباحك","held":"فترة الانتظار","heldHint":"كل نتيجة تنتظر {days} قبل الدفع.","next":"دفعة يوم الإثنين القادم","underMin":"المبلغ الأقل من {min} ينتقل إلى الأسبوع التالي.","lastPaid":"آخر دفعة: {amount} بتاريخ {date}","month":"شهر الحملة {m}","rank":"ترتيبك: {rank} من {of}","noRank":"لا زبون فعلي هذا الشهر بعد.","top3":"من أفضل 3 هذا الشهر: المركز {p}","paused":"الدفع على التسجيلات متوقف مؤقتاً لأن أقل من {pct}% من تسجيلاتك القديمة صاروا زبائن فعليين ({conv} من {old}). يبقى الدفع على الزبائن الفعليين كالمعتاد.","waiting":"تسجيلات قيد التحقق","notCounted":"غير محتسبة","results":"آخر النتائج","none":"لا تسجيلات على كودك بعد.","sign_up":"تسجيل","real_customer":"زبون فعلي","st_held":"قيد الانتظار","st_payable":"في الدفعة القادمة","st_paid":"مدفوعة","st_not_counted":"غير محتسبة","double":"ضعف السعر","pausedRow":"متوقف","payouts":"الدفعات","weekFrom":"أسبوع {date}","bonus":"مكافأة","milestone":"مكافأة الإنجاز، الزبائن الفعليون: {n}","po_due":"للدفع","po_paid":"مدفوعة","po_void":"أوقفها Range","doubleDays":"أيام السعر المضاعف: {dates}","foot":"ترى الأعداد فقط. لا يُظهر لك Range أبداً من سجّل أو طلب. هذه الأرقام سرّية.","ask":"عندك سؤال؟ راسلنا على {email}","updated":"آخر تحديث {time}","loading":"عم نحمّل أرقامك","badLink":"هذا الرابط لا يعمل. اطلب رابطاً جديداً من المنسّق.","offline":"ما في اتصال. تأكد من الإنترنت وجرّب مرة ثانية.","busy":"محاولات كثيرة. انتظر دقيقة وجرّب مرة ثانية.","retry":"جرّب مرة ثانية","lang":"English"}};
+  var AR_MONTHS=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
+  var EN_MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var q=new URLSearchParams(location.search);
+  var lang=q.get("lang")==="ar"||q.get("lang")==="en"?q.get("lang"):(/^ar/i.test(navigator.language||"")?"ar":"en");
+  var demo=q.get("demo")==="1";
+  var token=(location.hash||"").replace(/^#/,"").trim().toLowerCase();
+  var data=null,state="loading";
+  var $=function(id){return document.getElementById(id)};
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+  function t(k,v){var s=(W[lang]&&W[lang][k])||W.en[k]||k;if(v)for(var x in v)s=s.split("{"+x+"}").join(v[x]);return s}
+  function n(x){return '<span class="num">'+esc(x)+'</span>'}
+  function usd(c){var v=(Number(c)||0)/100,s=v.toFixed(v%1===0?0:2);return lang==="ar"?n(s)+" دولار":n("USD "+s)}
+  function day(iso){if(!iso)return "";var p=String(iso).slice(0,10).split("-");var m=Number(p[1])-1,d=Number(p[2]);
+    return lang==="ar"?n(d)+" "+AR_MONTHS[m]:n(d)+" "+EN_MONTHS[m]}
+  function days(k){k=Number(k)||0;if(lang!=="ar")return n(k)+(k===1?" day":" days");
+    if(k===1)return "يوم واحد";if(k===2)return "يومين";var m=k%100;
+    if(m>=3&&m<=10)return n(k)+" أيام";if(m>=11&&m<=99)return n(k)+" يوماً";return n(k)+" يوم"}
+  function word(group,key,fallback){var w=data&&data.words&&data.words[group]&&data.words[group][key];return w?(w[lang]||w.en):(fallback||key)}
+  function bonusLabel(ref){var m=/^milestone:(\d+)$/.exec(ref||"");if(m)return t("milestone",{n:n(m[1])});m=/^top3:(\d+):(\d)$/.exec(ref||"");
+    if(m)return t("bonus")+": "+t("top3",{p:n(m[2])});return t("bonus")}
+  function render(){
+    document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    document.title=t("title");
+    var b=$("lang");b.textContent=t("lang");b.setAttribute("lang",lang==="ar"?"en":"ar");
+    var out=$("out");
+    if(state!=="ok"){
+      $("hero").innerHTML="<h1>"+esc(t("title"))+"</h1>";
+      var msg=state==="loading"?t("loading"):state==="bad"?t("badLink"):state==="busy"?t("busy"):t("offline");
+      out.innerHTML='<div class="state" role="'+(state==="loading"?"status":"alert")+'" aria-live="polite"><p>'+esc(msg)+"</p>"+
+        (state==="offline"||state==="busy"?'<button type="button" id="retry">'+esc(t("retry"))+"</button>":"")+"</div>";
+      var r=$("retry");if(r)r.onclick=load;
+      return;
+    }
+    var p=data.page,h="";
+    $("hero").innerHTML="<h1>"+esc(t("title"))+"</h1><p>"+esc(t("hi",{name:p.name||""}))+"</p>"+
+      (p.codes&&p.codes.length?'<p class="small" style="margin-top:10px">'+esc(p.codes.length>1?t("codes"):t("code"))+'</p><div class="codes">'+
+        p.codes.map(function(c){return '<span class="chip">'+esc(c)+"</span>"}).join("")+"</div>":"");
+    var lv=null;for(var i=0;i<(p.levels||[]).length;i++)if(p.levels[i].level===p.level)lv=p.levels[i];
+    h+='<section class="card" aria-labelledby="lvlT"><div class="lvl"><div><small class="muted small" id="lvlT">'+esc(t("level"))+"</small><br><strong>"+
+      esc(word("levels",p.level,p.level_label))+"</strong></div>"+
+      (lv?'<span class="muted small">'+t("rate",{signUp:usd(lv.sign_up_usd_cents),real:usd(lv.real_customer_usd_cents)})+"</span>":"")+"</div>";
+    if(p.next_level&&p.next_level_at!=null){
+      var left=Math.max(0,p.next_level_at-p.real_customers),pct=p.next_level_at>0?Math.min(100,Math.round(p.real_customers*100/p.next_level_at)):100;
+      h+='<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+esc(p.next_level_at)+'" aria-valuenow="'+esc(p.real_customers)+'"><i style="width:'+pct+'%"></i></div>'+
+        '<p class="small" style="margin:0">'+esc(t("toNext",{level:word("levels",p.next_level,p.next_level_label)}))+": <b>"+t("more",{n:n(left)})+"</b></p>";
+    }else h+='<p class="small" style="margin:8px 0 0">'+esc(t("top"))+"</p>";
+    h+="</section>";
+    h+='<div class="tiles">'+
+      '<div class="tile"><small>'+esc(t("signUps"))+"</small><b>"+n(p.sign_ups)+"</b></div>"+
+      '<div class="tile"><small>'+esc(t("real"))+"</small><b>"+n(p.real_customers)+"</b></div>"+
+      '<div class="tile"><small>'+esc(t("week"))+"</small><span>"+t("weekLine",{s:n(p.sign_ups_week),r:n(p.real_customers_week)})+"</span></div>"+
+      '<div class="tile"><small>'+esc(t("paidSoFar"))+"</small><b>"+usd(p.paid_usd_cents)+"</b></div></div>";
+    h+='<section class="card"><h2>'+esc(t("money"))+'</h2><ul class="rows">'+
+      '<li><span class="k">'+esc(t("held"))+'</span><span class="v">'+usd(p.held_usd_cents)+"</span></li>"+
+      '<li><span class="k">'+esc(t("next"))+'</span><span class="v">'+usd(p.payable_usd_cents)+"</span></li>"+
+      '<li><span class="k">'+esc(t("paidSoFar"))+'</span><span class="v">'+usd(p.paid_usd_cents)+"</span></li></ul>"+
+      '<p class="muted small" style="margin:10px 0 0">'+t("heldHint",{days:days(p.hold_days)})+" "+t("underMin",{min:usd(p.payout_min_usd_cents)})+"</p>"+
+      (p.last_payout&&p.last_payout.paid_usd_cents!=null?'<p class="small" style="margin:8px 0 0">'+t("lastPaid",{amount:usd(p.last_payout.paid_usd_cents),date:day(p.last_payout.paid_at)})+"</p>":"")+
+      "</section>";
+    if(p.month){
+      h+='<section class="card"><h2>'+t("month",{m:n(p.month.month_no)})+'</h2><p style="margin:0">'+
+        (p.month.rank?t("rank",{rank:n(p.month.rank),of:n(p.month.of)}):esc(t("noRank")))+"</p>"+
+        (p.month.top3_place?'<p class="small" style="margin:6px 0 0"><span class="tag good">'+t("top3",{p:n(p.month.top3_place)})+"</span></p>":"")+
+        (p.double_rate_days&&p.double_rate_days.length?'<p class="muted small" style="margin:6px 0 0">'+t("doubleDays",{dates:p.double_rate_days.map(day).join(lang==="ar"?"، ":", ")})+"</p>":"")+
+        "</section>";
+    }
+    if(p.paused)h+='<div class="note" role="note">'+t("paused",{pct:n(p.pause_min_pct),conv:n(p.old_converted),old:n(p.old_sign_ups)})+"</div>";
+    var nc=Object.keys(p.not_counted||{});
+    if(p.waiting||nc.length){
+      h+='<section class="card"><ul class="rows">'+(p.waiting?'<li><span class="k">'+esc(t("waiting"))+'</span><span class="v">'+n(p.waiting)+"</span></li>":"")+"</ul>"+
+        (nc.length?'<h2 style="margin-top:'+(p.waiting?"14px":"0")+'">'+esc(t("notCounted"))+'</h2><ul class="rows">'+
+          nc.sort(function(a,b){return p.not_counted[b]-p.not_counted[a]}).map(function(k){
+            return '<li><span class="k">'+esc(word("reasons",k,k.replace(/_/g," ")))+'</span><span class="v">'+n(p.not_counted[k])+"</span></li>"}).join("")+"</ul>":"")+
+        "</section>";
+    }
+    h+='<section class="card"><h2>'+esc(t("results"))+"</h2>"+((p.recent||[]).length?'<ul class="rows">'+p.recent.map(function(r){
+      var tone=r.status==="paid"?"good":r.status==="not_counted"?"bad":r.status==="payable"?"":"warn";
+      var why=r.status==="not_counted"&&r.reason?": "+esc(word("reasons",r.reason,r.reason)):"";
+      return '<li><span class="k">'+esc(t(r.kind))+" <span class=\"muted small\">"+day(r.earned_on)+"</span><br>"+
+        '<span class="tag '+tone+'">'+esc(t("st_"+r.status))+why+"</span>"+(r.multiplier===2?'<span class="tag">'+esc(t("double"))+"</span>":"")+
+        (r.paused?'<span class="tag warn">'+esc(t("pausedRow"))+"</span>":"")+'</span><span class="v">'+(r.status==="not_counted"?"":usd(r.amount_usd_cents))+"</span></li>"}).join("")+"</ul>"
+      :'<p class="muted" style="margin:0">'+esc(t("none"))+"</p>")+"</section>";
+    if((p.payouts||[]).length){
+      h+='<section class="card"><h2>'+esc(t("payouts"))+'</h2><ul class="rows">'+p.payouts.map(function(o){
+        var tone=o.status==="paid"?"good":o.status==="void"?"bad":"warn";
+        var amt=o.status==="paid"&&o.paid_usd_cents!=null?o.paid_usd_cents:o.computed_usd_cents;
+        return '<li><span class="k">'+(o.kind==="bonus"?bonusLabel(o.bonus_ref):t("weekFrom",{date:day(o.week_start)}))+'<br><span class="tag '+tone+'">'+esc(t("po_"+o.status))+'</span></span><span class="v">'+usd(amt)+"</span></li>"}).join("")+"</ul></section>";
+    }
+    h+='<p class="foot">'+esc(t("foot"))+'<br><a href="mailto:'+esc(EMAIL)+'">'+t("ask",{email:'<span class="num">'+esc(EMAIL)+"</span>"})+"</a>"+
+      (p.generated_at?'<br><span>'+t("updated",{time:day(p.generated_at)})+"</span>":"")+"</p>";
+    out.innerHTML=h;
+  }
+  function load(){
+    state="loading";render();
+    if(demo){data=DEMO;state="ok";render();return}
+    if(!/^[0-9a-f]{32}$/.test(token)){state="bad";render();return}
+    var done=false,timer=setTimeout(function(){if(!done){done=true;state="offline";render()}},15000);
+    fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=UTF-8"},body:JSON.stringify({t:token}),cache:"no-store"})
+      .then(function(r){return r.json().catch(function(){return {ok:false}}).then(function(j){return {status:r.status,body:j}})})
+      .then(function(x){if(done)return;done=true;clearTimeout(timer);
+        if(x.status===200&&x.body&&x.body.ok){data=x.body;state="ok"}
+        else if(x.status===429){state="busy"}
+        else if(x.status===400||x.status===404){state="bad"}
+        else state="offline";render()})
+      .catch(function(){if(done)return;done=true;clearTimeout(timer);state="offline";render()});
+  }
+  $("lang").addEventListener("click",function(){lang=lang==="ar"?"en":"ar";render()});
+  window.addEventListener("hashchange",function(){token=(location.hash||"").replace(/^#/,"").trim().toLowerCase();load()});
+  load();
+})();</script>
+</body></html>

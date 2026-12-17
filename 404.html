@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Range</title><link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fcfbfd;--card:#fff;--ink:#2d2a5e;--muted:#5f6374;--line:#e6e8ee;--violet:#2d2a5e;--soft:#eceef5}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#15151c;--card:#1f1f28;--ink:#eceef5;--muted:#a3a7b8;--line:#34353f;--violet:#c9cff0;--soft:#2a2b38}.logo-l{display:none!important}.logo-d{display:block!important}}
@@ -29,7 +29,7 @@ html.is-inv body{display:block;place-items:normal;padding:0}
 .inv-code{background:linear-gradient(150deg,#37338a 0%,#2d2a5e 48%,#1d1b40 100%);color:#fff;border-radius:18px;padding:18px 18px 18px 20px}
 .inv-code small{display:block;font:600 13px/1.3 "Figtree",system-ui,sans-serif;letter-spacing:.01em;color:rgba(255,255,255,.72);margin-bottom:8px}
 .inv-row{display:flex;align-items:center;justify-content:space-between;gap:12px 14px;flex-wrap:wrap}
-.inv-row strong{font:800 34px/1.05 "Figtree",system-ui,sans-serif;letter-spacing:.1em;color:#fff;overflow-wrap:anywhere}
+.inv-row strong{font:700 34px/1.05 "Figtree",system-ui,sans-serif;letter-spacing:.1em;color:#fff;overflow-wrap:anywhere}
 .inv-row strong.l{font-size:26px}.inv-row strong.xl{font-size:19px;letter-spacing:.04em}
 .inv-copy{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2d2a5e;border:0;border-radius:999px;padding:11px 17px 11px 14px;font:700 14px/1 "Figtree",system-ui,sans-serif;cursor:pointer;white-space:nowrap;transition:transform .15s}
 .inv-copy:active{transform:scale(.97)}
@@ -79,7 +79,7 @@ html.is-inv body{display:block;place-items:normal;padding:0}
 <a class="inv-store" id="iPlay" href="https://play.google.com/store/apps/details?id=com.rangelebanon.customer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><div><small data-k="play">Get it on</small><span>Google Play</span></div></a>
 </div></div></li>
 <li><span class="inv-n">2</span><div><b data-k="s2">Type the code in your cart</b><p data-k="s2p" data-html></p></div></li>
-<li><span class="inv-n">3</span><div><b data-k="s3">Your first delivery is free</b><p data-k="s3p">Sign in and place your order.</p></div></li>
+<li><span class="inv-n">3</span><div><b data-k="s3">Your first delivery is free on a basket of $15 or more</b><p data-k="s3p">Sign in and place your order.</p></div></li>
 </ol>
 <a class="inv-open" id="iOpen" href="/" hidden data-k="open">App already on your phone? Open this invite in Range</a>
 </main>
@@ -87,14 +87,15 @@ html.is-inv body{display:block;place-items:normal;padding:0}
 </div></div>
 <script>
 (function(){
-  var RE=/^\/(product|r|s)\/([A-Za-z0-9_-]{1,64})\/?$/;
+  var RE=/^\/(product|r|c|s|w)\/([A-Za-z0-9_-]{1,64})\/?$/;
   // Local preview only: file:///.../404.html#/r/CODE (the live site always uses the path).
   var m=location.pathname.match(RE)||(location.protocol==="file:"&&location.hash.slice(1).match(RE));
   if(!m)return;
   var kind=m[1],code=m[2];
-  if(kind==="r")return invite(code);
+  if(kind==="r"||kind==="c")return invite(code,kind);
   var copy={product:["Someone shared a product with you","Open it in the Range app to see the price and order it."],
-            s:["Shop on Range","Open this shop in the Range app."]}[kind];
+            s:["Shop on Range","Open this shop in the Range app."],
+            w:["Someone shared a wish list with you","Open it in the Range app to see the items and order them."]}[kind];
   document.title=copy[0]+" · Range";
   document.getElementById("h").textContent=copy[0];
   document.getElementById("p").textContent=copy[1];
@@ -104,16 +105,21 @@ html.is-inv body{display:block;place-items:normal;padding:0}
   var get=document.getElementById("get");
   if(/Android/i.test(navigator.userAgent)){get.href="https://play.google.com/store/apps/details?id=com.rangelebanon.customer";get.textContent="Get Range on Google Play";}
   else{get.href="/";get.textContent="Get Range";}
-  function invite(code){
+  function invite(code,kind){
     code=code.toUpperCase();
     var T={en:{title:"Your invite to Range",eye:"An invite for you",h:"Your friend invited you to Range",tag:"Lebanese brands, delivered the same day.",
       codeL:"Your invite code",copy:"Copy code",copied:"Copied",s1:"Get the Range app",ios:"Download on the",play:"Get it on",
       s2:"Type the code in your cart",s2p:"Before you sign in, add anything to your cart, tap <strong>Have a code?</strong> and type the code.",
-      s3:"Your first delivery is free",s3p:"Sign in and place your order.",open:"App already on your phone? Open this invite in Range",lang:"عربي"},
-      ar:{title:"دعوتك إلى Range",eye:"دعوة لك",h:"صاحبك دعاك على Range",tag:"ماركات لبنانية، تصلك في نفس اليوم.",
+      s3:"Your first delivery is free on a basket of $15 or more",s3p:"Sign in and place your order.",open:"App already on your phone? Open this invite in Range",lang:"عربي"},
+      ar:{title:"دعوتك إلى Range",eye:"دعوة لك",h:"صاحبك دعاك على Range",tag:"ماركات لبنانية، بتوصلك بنفس اليوم.",
       codeL:"كود الدعوة",copy:"انسخ الكود",copied:"تم النسخ",s1:"نزّل تطبيق Range",ios:"تنزيل من",play:"احصل عليه من",
       s2:"اكتب الكود بالسلة",s2p:"قبل ما تسجّل دخولك، حطّ أي منتج بالسلة، اضغط <strong>عندك كود؟</strong> واكتب الكود.",
-      s3:"توصيلك الأول مجاني",s3p:"سجّل دخولك واطلب.",open:"التطبيق عندك؟ افتح الدعوة بتطبيق Range",lang:"English"}};
+      s3:"توصيلك الأول مجاني على طلب من 15$ وما فوق",s3p:"سجّل دخولك واطلب.",open:"التطبيق عندك؟ افتح الدعوة بتطبيق Range",lang:"English"}};
+    // A creator's link (/c/CODE): the same card, its own heading.
+    if(kind==="c"){
+      T.en.title="Your code for Range";T.en.eye="A code for you";T.en.h="Your code for Range";T.en.codeL="Your code";T.en.open="App already on your phone? Open this code in Range";
+      T.ar.title="كودك على Range";T.ar.eye="كود لك";T.ar.h="كودك على Range";T.ar.codeL="كودك";T.ar.open="التطبيق عندك؟ افتح الكود بتطبيق Range";
+    }
     var q=new URLSearchParams(location.search).get("lang");
     var lang=q==="ar"||q==="en"?q:(/^ar/i.test(navigator.language||"")?"ar":"en");
     var ua=navigator.userAgent,android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
